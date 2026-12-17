@@ -39,6 +39,40 @@
             <h2>Join Our Fellowship</h2>
             <p>Come and worship with us.</p>
         </section>
+        
+<section>
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <label for="visitorName">Your Name:</label>
+        <input
+            type="text"
+            id="visitorName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="visitorEmail">Your Email:</label>
+        <input
+            type="email"
+            id="visitorEmail"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="visitorMessage">Your Message:</label>
+        <textarea
+            id="visitorMessage"
+            placeholder="Write your message"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="response"></p>
+</section>
+
     </main>
 
     <footer>
